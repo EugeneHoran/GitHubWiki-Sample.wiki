@@ -17,3 +17,15 @@
 - [User manual][usermanual]
 
 </details>
+
+
+# Widgets
+
+<details><summary>CLICK ME</summary>
+
+- [Home][home]
+  - Test
+- [Technical documentation][techdocs]
+- [User manual][usermanual]
+
+</details>
