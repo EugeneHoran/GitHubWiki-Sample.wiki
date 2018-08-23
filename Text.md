@@ -89,7 +89,7 @@
 - **font** Object options
   - ```"size": int``` - Set text size
   - ```"family": String``` - Set font family
-  - ```"weight": String``` - Set font family type
+  - ```"weight": String``` - Set font family type| 
 ```
 {
   "content": [
@@ -105,10 +105,5 @@
 }
 ```
 
-
-	- font : Object 
-				- size : Integer - Set text size
-				- family : String - Font family
-				- weight : String - Font family type
 
 [android]: https://github.com/venuenext/venuenext_android/blob/8a961ed077fc6be15d82a060a2341b4cb61bb626/vncoreui/src/main/java/com/venuenext/vncoreui/ui/controls/widgets2/TextWidget2.java
