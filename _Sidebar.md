@@ -1,31 +1,14 @@
-# My menu
 
-- [Home][home]
-  - Test
-- [Technical documentation][techdocs]
-- [User manual][usermanual]
+<details><summary>Widgets</summary>
 
-[home]: https://github.com/EugeneHoran/GitHubWiki-Sample/wiki
+- [Text][text]
+- [TODO][techdocs]
+  - [TODO][home]
+- [TODO][usermanual]
+
+</details>
+
+
+[text]: https://github.com/EugeneHoran/GitHubWiki-Sample/wiki/Text
 [techdocs]: https://github.com/myproject/wiki/Technical-documentation
 [usermanual]: https://github.com/myproject/wiki/User-manual
-
-<details><summary>CLICK ME</summary>
-
-- [Home][home]
-  - Test
-- [Technical documentation][techdocs]
-- [User manual][usermanual]
-
-</details>
-
-
-# Widgets
-
-<details><summary>CLICK ME</summary>
-
-- [Home][home]
-  - Test
-- [Technical documentation][techdocs]
-- [User manual][usermanual]
-
-</details>
